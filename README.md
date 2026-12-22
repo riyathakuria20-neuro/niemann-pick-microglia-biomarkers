@@ -12,23 +12,26 @@ The repository is organized into four analysis phases. The scripts and outputs a
 
 ```text
 .
-├── data/metadata/
+├── data/
+│   └── metadata/
 ├── docs/
-│   ├── audit/
 │   ├── methods/
 │   └── reproducibility/
-├── figures/phase1/
-├── figures/phase2/
-├── figures/phase3/
-├── figures/phase4/
-├── scripts/phase1_historical/
-├── scripts/phase2/
-├── scripts/phase3/
-├── scripts/phase4/
-├── tables/phase1/
-├── tables/phase2/
-├── tables/phase3/
-├── tables/phase4/
+├── figures/
+│   ├── phase1/
+│   ├── phase2/
+│   ├── phase3/
+│   └── phase4/
+├── scripts/
+│   ├── phase1_historical/
+│   ├── phase2/
+│   ├── phase3/
+│   └── phase4/
+├── tables/
+│   ├── phase1/
+│   ├── phase2/
+│   ├── phase3/
+│   └── phase4/
 └── requirements.txt
 ```
 
