@@ -1,0 +1,110 @@
+Original Symbol,Alias Used,Ensembl ID,Present in var,Present in raw,Status,Reason
+A2M,,ENSG00000175899,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+ACE,,ENSG00000159640,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+ADCY1,,ENSG00000164742,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+ADCY10,,ENSG00000143199,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+ADCY2,,ENSG00000078295,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+ADCY3,,ENSG00000138031,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+ADCY4,,ENSG00000129467,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+ADCY5,,ENSG00000173175,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+ADCY6,,ENSG00000174233,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+ADCY7,,ENSG00000121281,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+ADCY8,,ENSG00000155897,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+ADCY9,,ENSG00000162104,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+AHSG,,ENSG00000145192,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+AKT1,,ENSG00000142208,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+AKT2,,ENSG00000105221,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+AKT3,,ENSG00000117020,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+ALB,,ENSG00000163631,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+ALK,,ENSG00000171094,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+ARHGDIB,,ENSG00000111348,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+ASAH1,,ENSG00000104763,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+ATG13,,ENSG00000175224,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+ATG14,,ENSG00000126775,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+B2M,,ENSG00000166710,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+BAG1,,ENSG00000107262,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+BAG3,,ENSG00000151929,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+BCL2L1,,ENSG00000171552,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+BNIP3,,ENSG00000176171,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+BNIP3L,,ENSG00000104765,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+CDC42,,ENSG00000070831,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+CDC42EP1,,ENSG00000128283,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+CDC42EP4,,ENSG00000179604,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+CDC42SE2,,ENSG00000158985,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+CERK,,ENSG00000100422,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+CERS2,,ENSG00000143418,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+CFL1,,ENSG00000172757,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+CFL2,,ENSG00000165410,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+CP,,ENSG00000047457,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+CTSB,,ENSG00000164733,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+CTSD,,ENSG00000117984,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+CTSF,,ENSG00000174080,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+CTSS,,ENSG00000163131,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+CTSZ,,ENSG00000101160,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+DEGS1,,ENSG00000143753,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+DNAJA1,,ENSG00000086061,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+DNAJB1,,ENSG00000132002,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+DNM1L,,ENSG00000087470,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+EEF1A1,,ENSG00000156508,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+EEF1A2,,ENSG00000101210,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+EGFR,,ENSG00000146648,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+EIF2S1,,ENSG00000134001,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+FIS1,,ENSG00000214253,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+FXN,,ENSG00000165060,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+GAB1,,ENSG00000109458,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+GALC,,ENSG00000054983,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+GBA,GBA1,ENSG00000177628,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+GBA2,,ENSG00000070610,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+GC,,ENSG00000145321,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+GFAP,,ENSG00000131095,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+GRB2,,ENSG00000177885,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+HP,,ENSG00000257017,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+HSP90AA1,,ENSG00000080824,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+HSP90AB1,,ENSG00000096384,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+HSPA2,,ENSG00000126803,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+HSPA4,,ENSG00000170606,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+HSPA8,,ENSG00000109971,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+HSPA9,,ENSG00000113013,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+HSPD1,,ENSG00000144381,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+INSR,,ENSG00000171105,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+IRS1,,ENSG00000169047,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+IRS2,,ENSG00000185950,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+JAK2,,ENSG00000096968,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+MAP3K4,,ENSG00000085511,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+MFN2,,ENSG00000116688,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+NACA,,ENSG00000196531,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+PAK1,,ENSG00000149269,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+PCBP1,,ENSG00000169564,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+PIK3CA,,ENSG00000121879,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+PLD2,,ENSG00000129219,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+PLG,,ENSG00000122194,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+PSAP,,ENSG00000197746,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+PTK2,,ENSG00000169398,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+PTK2B,,ENSG00000120899,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+PTPN1,,ENSG00000196396,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+RABIF,,ENSG00000183155,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+RAC2,,ENSG00000128340,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+RAC3,,ENSG00000169750,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+RALA,,ENSG00000006451,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+RALBP1,,ENSG00000017797,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+RHOA,,ENSG00000067560,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+ROCK2,,ENSG00000134318,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+RPL13A,,ENSG00000142541,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+RPL32,,ENSG00000144713,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+RPLP0,,ENSG00000089157,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+RPS3,,ENSG00000149273,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+RPS6,,ENSG00000137154,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+RPSA,,ENSG00000168028,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+SERPINF2,,ENSG00000167711,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+SMPD1,,ENSG00000166311,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+SMPD2,,ENSG00000135587,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+SRC,,ENSG00000197122,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+STAT1,,ENSG00000115415,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+STAT3,,ENSG00000168610,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+SYK,,ENSG00000165025,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+THRA,,ENSG00000126351,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+TTR,,ENSG00000118271,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.
+UCHL1,,ENSG00000154277,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+UGT8,,ENSG00000174607,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+VDAC1,,ENSG00000213585,True,True,Present in X and raw,Ensembl ID found in .var (X) and .raw.var (both HVG namespaces).
+WAS,,ENSG00000015285,False,False,Not detected,Ensembl ID not present in the atlas 3000-HVG universe (.var/.SCT_features/.raw all identical). Gene was not retained as a highly-variable feature in HuMicA v2.

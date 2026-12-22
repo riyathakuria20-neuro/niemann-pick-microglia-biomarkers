@@ -1,0 +1,42 @@
+symbol,module_id,module_name,ensembl,entrez,id_validated
+A2M,8,Blood microparticle,ENSG00000175899,2,True
+ADCY2,1,PKA activation in glucagon signalling,ENSG00000078295,108,True
+ADCY7,1,PKA activation in glucagon signalling,ENSG00000121281,113,True
+ADCY9,1,PKA activation in glucagon signalling,ENSG00000162104,115,True
+ASAH1,10,Sphingolipid metabolism,ENSG00000104763,427,True
+BAG3,9,Response to unfolded protein,ENSG00000151929,9531,True
+BCL2L1,7,Apoptosis,ENSG00000171552,598,True
+BNIP3L,7,Apoptosis,ENSG00000104765,665,True
+CDC42SE2,5,Rho protein signal transduction,ENSG00000158985,56990,True
+CFL1,5,Rho protein signal transduction,ENSG00000172757,1072,True
+CTSS,7,Apoptosis,ENSG00000163131,1520,True
+DNAJA1,9,Response to unfolded protein,ENSG00000086061,3301,True
+DNAJB1,9,Response to unfolded protein,ENSG00000132002,3337,True
+EEF1A1,6,Eukaryotic Translation Elongation,ENSG00000156508,1915,True
+GAB1,4,Epidermal growth factor receptor signaling pathway,ENSG00000109458,2549,True
+GFAP,6,Eukaryotic Translation Elongation,ENSG00000131095,2670,True
+GRB2,4,Epidermal growth factor receptor signaling pathway,ENSG00000177885,2885,True
+HSP90AA1,9,Response to unfolded protein,ENSG00000080824,3320,True
+HSP90AB1,9,Response to unfolded protein,ENSG00000096384,3326,True
+HSPA4,9,Response to unfolded protein,ENSG00000170606,3308,True
+HSPA8,9,Response to unfolded protein,ENSG00000109971,3312,True
+HSPD1,9,Response to unfolded protein,ENSG00000144381,3329,True
+IRS2,4,Epidermal growth factor receptor signaling pathway,ENSG00000185950,8660,True
+JAK2,4,Epidermal growth factor receptor signaling pathway,ENSG00000096968,3717,True
+MAP3K4,5,Rho protein signal transduction,ENSG00000085511,4216,True
+NACA,6,Eukaryotic Translation Elongation,ENSG00000196531,4666,True
+PAK1,5,Rho protein signal transduction,ENSG00000149269,5058,True
+PCBP1,6,Eukaryotic Translation Elongation,ENSG00000169564,5093,True
+PIK3CA,4,Epidermal growth factor receptor signaling pathway,ENSG00000121879,5290,True
+PSAP,10,Sphingolipid metabolism,ENSG00000197746,5660,True
+PTK2,4,Epidermal growth factor receptor signaling pathway,ENSG00000169398,5747,True
+PTK2B,4,Epidermal growth factor receptor signaling pathway,ENSG00000120899,2185,True
+PTPN1,4,Epidermal growth factor receptor signaling pathway,ENSG00000196396,5770,True
+RALA,5,Rho protein signal transduction,ENSG00000006451,5898,True
+ROCK2,4,Epidermal growth factor receptor signaling pathway,ENSG00000134318,9475,True
+STAT1,4,Epidermal growth factor receptor signaling pathway,ENSG00000115415,6772,True
+STAT3,4,Epidermal growth factor receptor signaling pathway,ENSG00000168610,6774,True
+SYK,4,Epidermal growth factor receptor signaling pathway,ENSG00000165025,6850,True
+UCHL1,9,Response to unfolded protein,ENSG00000154277,7345,True
+UGT8,10,Sphingolipid metabolism,ENSG00000174607,7368,True
+VDAC1,7,Apoptosis,ENSG00000213585,7416,True

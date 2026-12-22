@@ -1,0 +1,9 @@
+string_cluster_id,module_name,n_human_genes,n_mouse_orthologs,coverage_pct,human_genes,mouse_orthologs
+1,PKA activation in glucagon signalling,3,3,100.0,ADCY2;ADCY7;ADCY9,Adcy2;Adcy7;Adcy9
+4,Epidermal growth factor receptor signaling pathway,12,12,100.0,GAB1;GRB2;IRS2;JAK2;PIK3CA;PTK2;PTK2B;PTPN1;ROCK2;STAT1;STAT3;SYK,Gab1;Grb2;Irs2;Jak2;Pik3ca;Ptk2;Ptk2b;Ptpn1;Rock2;Stat1;Stat3;Syk
+5,Rho protein signal transduction,5,5,100.0,CDC42SE2;CFL1;MAP3K4;PAK1;RALA,Cdc42se2;Cfl1;Map3k4;Pak1;Rala
+6,Eukaryotic Translation Elongation,4,4,100.0,EEF1A1;GFAP;NACA;PCBP1,Eef1a1;Gfap;Naca;Pcbp1
+7,Apoptosis,4,4,100.0,BCL2L1;BNIP3L;CTSS;VDAC1,Bcl2l1;Bnip3l;Ctss;Vdac1
+8,Blood microparticle,1,1,100.0,A2M,A2m
+9,Response to unfolded protein,9,9,100.0,BAG3;DNAJA1;DNAJB1;HSP90AA1;HSP90AB1;HSPA4;HSPA8;HSPD1;UCHL1,Bag3;Dnaja1;Dnajb1;Hsp90aa1;Hsp90ab1;Hspa4;Hspa8;Hspd1;Uchl1
+10,Sphingolipid metabolism,3,3,100.0,ASAH1;PSAP;UGT8,Asah1;Psap;Ugt8a

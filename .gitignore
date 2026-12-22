@@ -1,0 +1,30 @@
+# Python environments and caches
+.venv/
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# macOS metadata
+.DS_Store
+
+# Large scientific data and serialized checkpoints
+*.h5ad
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+
+# Runtime logs and temporary files
+logs/
+*.log
+*.tmp
+
+# Generated analysis checkpoints
+checkpoints/

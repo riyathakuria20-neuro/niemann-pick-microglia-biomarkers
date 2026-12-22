@@ -1,0 +1,9 @@
+string_cluster_id,module,module_name,n_genes,n_dynamic,dynamic_frac,module_class,onset_week,onset_ci_lo,onset_ci_hi,peak_abs_delta,bootstrap_frac_remodel,remodels,direction,timing,pattern,pelt_r2
+6,M6,Eukaryotic Translation Elongation,4,4,1.0,Dynamic-dominant,3.0,3.0,6.0,1.205,0.954,True,up,early,persistent,0.5
+8,M8,Blood microparticle,1,1,1.0,Dynamic-dominant,,3.0,6.0,2.573,0.475,False,up,none,no_change,
+9,M9,Response to unfolded protein,9,7,0.7777777777777778,Dynamic-dominant,,3.0,6.0,0.213,0.662,False,down,none,no_change,
+10,M10,Sphingolipid metabolism,3,2,0.6666666666666666,Dynamic-dominant,,3.0,6.0,0.361,0.546,False,down,none,no_change,
+7,M7,Apoptosis,4,2,0.5,Stable-dominant,3.0,3.0,3.0,0.542,0.865,True,up,early,transient,0.375
+5,M5,Rho protein signal transduction,5,2,0.4,Stable-dominant,,3.0,6.0,0.145,0.544,False,down,none,no_change,
+1,M1,PKA activation in glucagon signalling,3,1,0.3333333333333333,Stable-dominant,6.0,3.0,6.0,0.407,0.636,True,up,late,transient,0.198
+4,M4,Epidermal growth factor receptor signaling pathway,12,2,0.16666666666666666,Stable-dominant,3.0,3.0,6.0,0.456,0.657,True,down,early,transient,0.126

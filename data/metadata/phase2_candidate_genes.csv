@@ -1,0 +1,42 @@
+symbol,ensembl_id,stability_status,string_cluster_id,string_cluster_name
+A2M,ENSG00000175899,Dynamic,8,Blood microparticle
+ADCY2,ENSG00000078295,Dynamic,1,PKA activation in glucagon signalling
+ADCY7,ENSG00000121281,Stable,1,PKA activation in glucagon signalling
+ADCY9,ENSG00000162104,Stable,1,PKA activation in glucagon signalling
+ASAH1,ENSG00000104763,Stable,10,Sphingolipid metabolism
+BAG3,ENSG00000151929,Dynamic,9, Response to unfolded protein
+BCL2L1,ENSG00000171552,Stable,7,Apoptosis
+BNIP3L,ENSG00000104765,Dynamic,7,Apoptosis
+CDC42SE2,ENSG00000158985,Stable,5,＋ Rho protein signal transduction
+CFL1,ENSG00000172757,Dynamic,5,＋ Rho protein signal transduction
+CTSS,ENSG00000163131,Stable,7,Apoptosis
+DNAJA1,ENSG00000086061,Dynamic,9, Response to unfolded protein
+DNAJB1,ENSG00000132002,Dynamic,9, Response to unfolded protein
+EEF1A1,ENSG00000156508,Dynamic,6,Eukaryotic Translation Elongation
+GAB1,ENSG00000109458,Stable,4,＋ Epidermal growth factor receptor signaling pathway
+GFAP,ENSG00000131095,Dynamic,6,Eukaryotic Translation Elongation
+GRB2,ENSG00000177885,Stable,4,＋ Epidermal growth factor receptor signaling pathway
+HSP90AA1,ENSG00000080824,Dynamic,9, Response to unfolded protein
+HSP90AB1,ENSG00000096384,Dynamic,9, Response to unfolded protein
+HSPA4,ENSG00000170606,Stable,9, Response to unfolded protein
+HSPA8,ENSG00000109971,Dynamic,9, Response to unfolded protein
+HSPD1,ENSG00000144381,Stable,9, Response to unfolded protein
+IRS2,ENSG00000185950,Stable,4,＋ Epidermal growth factor receptor signaling pathway
+JAK2,ENSG00000096968,Stable,4,＋ Epidermal growth factor receptor signaling pathway
+MAP3K4,ENSG00000085511,Stable,5,＋ Rho protein signal transduction
+NACA,ENSG00000196531,Dynamic,6,Eukaryotic Translation Elongation
+PAK1,ENSG00000149269,Dynamic,5,＋ Rho protein signal transduction
+PCBP1,ENSG00000169564,Dynamic,6,Eukaryotic Translation Elongation
+PIK3CA,ENSG00000121879,Stable,4,＋ Epidermal growth factor receptor signaling pathway
+PSAP,ENSG00000197746,Dynamic,10,Sphingolipid metabolism
+PTK2,ENSG00000169398,Stable,4,＋ Epidermal growth factor receptor signaling pathway
+PTK2B,ENSG00000120899,Dynamic,4,＋ Epidermal growth factor receptor signaling pathway
+PTPN1,ENSG00000196396,Stable,4,＋ Epidermal growth factor receptor signaling pathway
+RALA,ENSG00000006451,Stable,5,＋ Rho protein signal transduction
+ROCK2,ENSG00000134318,Stable,4,＋ Epidermal growth factor receptor signaling pathway
+STAT1,ENSG00000115415,Dynamic,4,＋ Epidermal growth factor receptor signaling pathway
+STAT3,ENSG00000168610,Stable,4,＋ Epidermal growth factor receptor signaling pathway
+SYK,ENSG00000165025,Stable,4,＋ Epidermal growth factor receptor signaling pathway
+UCHL1,ENSG00000154277,Dynamic,9, Response to unfolded protein
+UGT8,ENSG00000174607,Dynamic,10,Sphingolipid metabolism
+VDAC1,ENSG00000213585,Dynamic,7,Apoptosis

@@ -1,0 +1,9 @@
+module_id,module_name,n_genes,A1_ortholog_coverage_frac,A1_human_coherence_top_state,A1_human_most_active_state,A2_npc_remodels,A2_npc_onset_week,A2_npc_pattern,A2_npc_persistent,A2_npc_peak_abs_delta,A2_npc_bootstrap_support,A2_npc_direction,A2_evidence_call,A3_pct_dynamic,A3_module_class,A3_n_dynamic,A3_n_stable,A3_dynamic_ratio
+1,PKA activation in glucagon signalling,3,1.0,0.0559,Homeos3,True,6.0,transient,False,0.407,0.636,up,Moderate,33.3,Stable-dominant,1,2,0.3333
+4,Epidermal growth factor receptor signaling pathway,12,1.0,0.0177,MAC,True,3.0,transient,False,0.456,0.657,down,Moderate,16.7,Stable-dominant,2,10,0.1667
+5,Rho protein signal transduction,5,1.0,0.0197,Homeos2,False,,none,False,0.145,0.544,down,Stable,40.0,Stable-dominant,2,3,0.4
+6,Eukaryotic Translation Elongation,4,1.0,0.0278,Ribo.DAM2,True,3.0,persistent,True,1.205,0.954,up,Strong,100.0,Dynamic-dominant,4,0,1.0
+7,Apoptosis,4,1.0,0.0153,Inflam.DAM,True,3.0,transient,False,0.542,0.865,up,Strong,50.0,Stable-dominant,2,2,0.5
+8,Blood microparticle,1,1.0,,Lipo.DAM,False,,none,False,2.573,0.475,up,Ambiguous,100.0,Dynamic-dominant,1,0,1.0
+9,Response to unfolded protein,9,1.0,0.0876,DIMs,False,,none,False,0.213,0.662,down,Stable,77.8,Dynamic-dominant,7,2,0.7778
+10,Sphingolipid metabolism,3,1.0,0.011,Lipo.DAM,False,,none,False,0.361,0.546,down,Stable,66.7,Dynamic-dominant,2,1,0.6667

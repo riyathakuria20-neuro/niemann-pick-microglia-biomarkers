@@ -1,0 +1,9 @@
+metric,value,reference,pass
+P1_microglia_N,2656,>= 500,True
+P2_connected_components,1,== 1,True
+P3_diffusion_eigen_gap,0.0445,> 0,True
+P4_spearman_dpt_DAM,0.069,|rho| >= 0.3,False
+P4b_spearman_dpt_homeo,0.176,"(sign check, <0 expected)",False
+P5_genotype_shift_p,1.00e+00,< 0.05 (KO>WT),False
+B1_bulk_timepoints,4,>= 3,True
+B2_bulk_DAM_vs_week_rho,0.746,> 0 and p<0.10,True

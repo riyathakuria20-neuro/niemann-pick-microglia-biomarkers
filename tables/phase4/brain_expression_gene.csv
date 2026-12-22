@@ -1,0 +1,43 @@
+gene,ensembl,brain_regional_specificity,brain_regional_distribution,sn_brain_specificity,sn_brain_distribution,tissue_specificity,tissue_distribution,brain_sn_detection,brain_reg_detection,brain_concordant,module_id
+SMPD1,ENSG00000166311,Low region specificity,Detected in all,Low cell type specificity,Detected in all,Low tissue specificity,Detected in all,1.0,1.0,True,
+A2M,ENSG00000175899,Low region specificity,Detected in all,Group enriched,Detected in all,Tissue enhanced,Detected in all,1.0,1.0,True,8.0
+ADCY2,ENSG00000078295,Low region specificity,Detected in all,Cell type enhanced,Detected in all,Group enriched,Detected in many,1.0,1.0,True,1.0
+ADCY7,ENSG00000121281,Low region specificity,Detected in all,Cell type enhanced,Detected in many,Tissue enhanced,Detected in many,0.75,1.0,True,1.0
+ADCY9,ENSG00000162104,Low region specificity,Detected in all,Low cell type specificity,Detected in all,Tissue enhanced,Detected in all,1.0,1.0,True,1.0
+ASAH1,ENSG00000104763,Low region specificity,Detected in all,Low cell type specificity,Detected in all,Tissue enhanced,Detected in all,1.0,1.0,True,10.0
+BAG3,ENSG00000151929,Low region specificity,Detected in all,Cell type enhanced,Detected in many,Tissue enhanced,Detected in all,0.75,1.0,True,9.0
+BCL2L1,ENSG00000171552,Low region specificity,Detected in all,Cell type enhanced,Detected in all,Low tissue specificity,Detected in all,1.0,1.0,True,7.0
+BNIP3L,ENSG00000104765,Low region specificity,Detected in all,Low cell type specificity,Detected in all,Low tissue specificity,Detected in all,1.0,1.0,True,7.0
+CDC42SE2,ENSG00000158985,Low region specificity,Detected in all,Cell type enhanced,Detected in all,Low tissue specificity,Detected in all,1.0,1.0,True,5.0
+CFL1,ENSG00000172757,Low region specificity,Detected in all,Low cell type specificity,Detected in all,Low tissue specificity,Detected in all,1.0,1.0,True,5.0
+CTSS,ENSG00000163131,Low region specificity,Detected in all,Group enriched,Detected in all,Tissue enhanced,Detected in all,1.0,1.0,True,7.0
+DNAJA1,ENSG00000086061,Low region specificity,Detected in all,Low cell type specificity,Detected in all,Low tissue specificity,Detected in all,1.0,1.0,True,9.0
+DNAJB1,ENSG00000132002,Low region specificity,Detected in all,Cell type enhanced,Detected in all,Low tissue specificity,Detected in all,1.0,1.0,True,9.0
+EEF1A1,ENSG00000156508,Low region specificity,Detected in all,Cell type enhanced,Detected in all,Low tissue specificity,Detected in all,1.0,1.0,True,6.0
+GAB1,ENSG00000109458,Low region specificity,Detected in all,Cell type enhanced,Detected in all,Low tissue specificity,Detected in all,1.0,1.0,True,4.0
+GFAP,ENSG00000131095,Low region specificity,Detected in all,Cell type enriched,Detected in many,Tissue enriched,Detected in many,0.75,1.0,True,6.0
+GRB2,ENSG00000177885,Low region specificity,Detected in all,Cell type enhanced,Detected in all,Low tissue specificity,Detected in all,1.0,1.0,True,4.0
+HSP90AA1,ENSG00000080824,Low region specificity,Detected in all,Low cell type specificity,Detected in all,Low tissue specificity,Detected in all,1.0,1.0,True,9.0
+HSP90AB1,ENSG00000096384,Low region specificity,Detected in all,Low cell type specificity,Detected in all,Low tissue specificity,Detected in all,1.0,1.0,True,9.0
+HSPA4,ENSG00000170606,Low region specificity,Detected in all,Low cell type specificity,Detected in all,Low tissue specificity,Detected in all,1.0,1.0,True,9.0
+HSPA8,ENSG00000109971,Low region specificity,Detected in all,Low cell type specificity,Detected in all,Low tissue specificity,Detected in all,1.0,1.0,True,9.0
+HSPD1,ENSG00000144381,Low region specificity,Detected in all,Low cell type specificity,Detected in all,Tissue enhanced,Detected in all,1.0,1.0,True,9.0
+IRS2,ENSG00000185950,Low region specificity,Detected in all,Low cell type specificity,Detected in all,Tissue enhanced,Detected in all,1.0,1.0,True,4.0
+JAK2,ENSG00000096968,Low region specificity,Detected in all,Low cell type specificity,Detected in all,Low tissue specificity,Detected in all,1.0,1.0,True,4.0
+MAP3K4,ENSG00000085511,Low region specificity,Detected in all,Low cell type specificity,Detected in all,Low tissue specificity,Detected in all,1.0,1.0,True,5.0
+NACA,ENSG00000196531,Low region specificity,Detected in all,Low cell type specificity,Detected in all,Low tissue specificity,Detected in all,1.0,1.0,True,6.0
+PAK1,ENSG00000149269,Low region specificity,Detected in all,Low cell type specificity,Detected in all,Tissue enhanced,Detected in all,1.0,1.0,True,5.0
+PCBP1,ENSG00000169564,Low region specificity,Detected in all,Low cell type specificity,Detected in all,Low tissue specificity,Detected in all,1.0,1.0,True,6.0
+PIK3CA,ENSG00000121879,Low region specificity,Detected in all,Low cell type specificity,Detected in all,Low tissue specificity,Detected in all,1.0,1.0,True,4.0
+PSAP,ENSG00000197746,Low region specificity,Detected in all,Low cell type specificity,Detected in all,Low tissue specificity,Detected in all,1.0,1.0,True,10.0
+PTK2,ENSG00000169398,Low region specificity,Detected in all,Low cell type specificity,Detected in all,Low tissue specificity,Detected in all,1.0,1.0,True,4.0
+PTK2B,ENSG00000120899,Low region specificity,Detected in all,Low cell type specificity,Detected in all,Tissue enhanced,Detected in all,1.0,1.0,True,4.0
+PTPN1,ENSG00000196396,Low region specificity,Detected in all,Low cell type specificity,Detected in all,Low tissue specificity,Detected in all,1.0,1.0,True,4.0
+RALA,ENSG00000006451,Low region specificity,Detected in all,Low cell type specificity,Detected in all,Low tissue specificity,Detected in all,1.0,1.0,True,5.0
+ROCK2,ENSG00000134318,Low region specificity,Detected in all,Low cell type specificity,Detected in all,Low tissue specificity,Detected in all,1.0,1.0,True,4.0
+STAT1,ENSG00000115415,Low region specificity,Detected in all,Low cell type specificity,Detected in all,Low tissue specificity,Detected in all,1.0,1.0,True,4.0
+STAT3,ENSG00000168610,Low region specificity,Detected in all,Low cell type specificity,Detected in all,Low tissue specificity,Detected in all,1.0,1.0,True,4.0
+SYK,ENSG00000165025,Low region specificity,Detected in all,Cell type enriched,Detected in many,Tissue enhanced,Detected in many,0.75,1.0,True,4.0
+UCHL1,ENSG00000154277,Low region specificity,Detected in all,Low cell type specificity,Detected in all,Group enriched,Detected in many,1.0,1.0,True,9.0
+UGT8,ENSG00000174607,Low region specificity,Detected in all,Group enriched,Detected in many,Tissue enriched,Detected in many,0.75,1.0,True,10.0
+VDAC1,ENSG00000213585,Low region specificity,Detected in all,Low cell type specificity,Detected in all,Tissue enhanced,Detected in all,1.0,1.0,True,7.0

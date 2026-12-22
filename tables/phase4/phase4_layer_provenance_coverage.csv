@@ -1,0 +1,9 @@
+layer,source,access_date,level,metric,coverage_frac,missingness_note
+A1_conservation,HuMicAtlas v2.0.0 (internal Phase 2),2026-07-19,module,coherence at top DAM state,0.875,"M8 single-gene: coherence structurally undefined (NaN, excluded from its own block mean)"
+A2_npc_kinetics,GSE152158 bulk time course (internal Phase 3),2026-07-19,module,peak|Δ| × bootstrap support,1.0,complete; M5/M8/M9/M10 non-remodelers carry raw peak|Δ| but low bootstrap
+A3_dynamics,developmental atlas NormFinder (internal Phase 2),2026-07-19,module/gene,dynamic_ratio,1.0,complete
+E1_perturbation,LINCS L1000 SMPD1 CRISPR-KO (Enrichr),2026-07-19,module/gene,Fisher OR vs SMPD1 sig,1.0,"0/41 overlap → null; soft-fail, zero weight"
+E2_asm_network,STRING v12 + Reactome + KEGG,2026-07-19,module/gene,consolidated ASM-proximity,1.0,complete
+E3_regulatory,ChEA3 + SMPD1 ChIP-X regulators,2026-07-19,module/gene,SMPD1-TF Fisher OR,1.0,"complete; all 8 significant, down-weighted ×0.5"
+E4_brain_expression,Human Protein Atlas,2026-07-19,module/gene,detection concordance,1.0,"complete; eligibility gate, all pass, not weighted"
+E5_disease,Open Targets Platform + NCBI ClinVar,2026-07-19,module/gene,OT LSD/neuro + ClinVar,1.0,complete

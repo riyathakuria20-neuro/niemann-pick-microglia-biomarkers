@@ -1,0 +1,9 @@
+module_id,module_name,InternalBlock,ExternalBlock,ModuleScore,E4_gate_pass,rank_50/50,rank_60/40,rank_70/30,tier_60/40,tier_changes,priority_rank,A2_evidence_call,A2_npc_remodels,A2_npc_bootstrap_support
+8,Blood microparticle,1.0,0.0692,0.6277,True,2,1,1,High,False,1,Ambiguous,False,0.475
+9,Response to unfolded protein,0.5959,0.4759,0.5479,True,1,2,3,High,False,2,Stable,False,0.662
+6,Eukaryotic Translation Elongation,0.7186,0.2209,0.5195,True,4,3,2,High,True,3,Strong,True,0.954
+10,Sphingolipid metabolism,0.2345,0.815,0.4667,True,3,4,4,Mid,True,4,Stable,False,0.546
+7,Apoptosis,0.2657,0.4575,0.3424,True,5,5,5,Mid,False,5,Strong,True,0.865
+4,Epidermal growth factor receptor signaling pathway,0.0935,0.4935,0.2535,True,6,6,7,Low,False,6,Moderate,True,0.657
+1,PKA activation in glucagon signalling,0.3145,0.0788,0.2202,True,8,7,6,Low,False,7,Moderate,True,0.636
+5,Rho protein signal transduction,0.1312,0.2692,0.1864,True,7,8,8,Low,False,8,Stable,False,0.544

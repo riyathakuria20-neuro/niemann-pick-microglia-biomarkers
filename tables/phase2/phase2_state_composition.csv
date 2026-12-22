@@ -1,0 +1,9 @@
+preferred_state,Dynamic,Stable,n_genes,preferred_group
+Homeos1,0,2,2,Homeostatic
+Homeos3,0,1,1,Homeostatic
+Inflam.DAM,2,5,7,DAM
+Ribo.DAM1,4,1,5,DAM
+Ribo.DAM2,5,0,5,DAM
+Lipo.DAM,4,5,9,DAM
+DIMs,6,4,10,DIM
+MAC,0,2,2,Macrophage

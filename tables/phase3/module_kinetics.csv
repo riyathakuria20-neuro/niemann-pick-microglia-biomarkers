@@ -1,0 +1,9 @@
+string_cluster_id,module_name,onset_week,onset_ci_lo,onset_ci_hi,peak_week,peak_ci_lo,peak_ci_hi,direction,timing,pattern,delta_week9,peak_abs_delta,pelt_r2,pwlf_break_week,pwlf_r2,bootstrap_frac_remodel,remodels
+1,PKA activation in glucagon signalling,6.0,3.0,6.0,3.0,1.0,9.0,up,late,transient,-0.054,0.407,0.198,1.0,0.545,0.636,True
+4,Epidermal growth factor receptor signaling pathway,3.0,3.0,6.0,3.0,1.0,6.0,down,early,transient,-0.002,0.456,0.126,1.0,0.864,0.657,True
+5,Rho protein signal transduction,,3.0,6.0,6.0,3.0,6.0,down,none,no_change,0.018,0.145,,7.33,0.97,0.544,False
+6,Eukaryotic Translation Elongation,3.0,3.0,6.0,9.0,3.0,9.0,up,early,persistent,1.205,1.205,0.5,3.66,1.0,0.954,True
+7,Apoptosis,3.0,3.0,3.0,3.0,3.0,9.0,up,early,transient,0.338,0.542,0.375,1.0,0.982,0.865,True
+8,Blood microparticle,,3.0,6.0,3.0,1.0,9.0,up,none,no_change,0.59,2.573,,1.0,0.816,0.475,False
+9,Response to unfolded protein,,3.0,6.0,9.0,1.0,9.0,down,none,no_change,-0.213,0.213,,8.15,0.969,0.662,False
+10,Sphingolipid metabolism,,3.0,6.0,1.0,1.0,9.0,down,none,no_change,-0.239,0.361,,1.0,0.954,0.546,False

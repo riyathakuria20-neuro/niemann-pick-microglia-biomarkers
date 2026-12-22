@@ -1,0 +1,9 @@
+module,module_name,n_genes,pct_dynamic_human,module_class,npc_remodels,onset_week,direction,pattern,peak_abs_delta
+M1,PKA activation in glucagon signalling,3,33.3,Stable-dominant,True,6.0,up,transient,0.407
+M4,Epidermal growth factor receptor signaling pathway,12,16.7,Stable-dominant,True,3.0,down,transient,0.456
+M5,Rho protein signal transduction,5,40.0,Stable-dominant,False,,n/a,n/a,0.145
+M6,Eukaryotic Translation Elongation,4,100.0,Dynamic-dominant,True,3.0,up,persistent,1.205
+M7,Apoptosis,4,50.0,Stable-dominant,True,3.0,up,transient,0.542
+M8,Blood microparticle,1,100.0,Dynamic-dominant,False,,n/a,n/a,2.573
+M9,Response to unfolded protein,9,77.8,Dynamic-dominant,False,,n/a,n/a,0.213
+M10,Sphingolipid metabolism,3,66.7,Dynamic-dominant,False,,n/a,n/a,0.361

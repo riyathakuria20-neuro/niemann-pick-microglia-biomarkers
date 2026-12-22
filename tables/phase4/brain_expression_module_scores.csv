@@ -1,0 +1,9 @@
+module_id,module_size,n_brain_expressed,n_brain_concordant,frac_brain_concordant,mean_brain_sn_detection,mean_brain_regional_detection,brain_concordance_score
+1,3,3,3,1.0,0.917,1.0,0.917
+4,12,12,12,1.0,0.979,1.0,0.979
+5,5,5,5,1.0,1.0,1.0,1.0
+6,4,4,4,1.0,0.938,1.0,0.938
+7,4,4,4,1.0,1.0,1.0,1.0
+8,1,1,1,1.0,1.0,1.0,1.0
+9,9,9,9,1.0,0.972,1.0,0.972
+10,3,3,3,1.0,0.917,1.0,0.917

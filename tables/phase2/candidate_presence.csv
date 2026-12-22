@@ -1,0 +1,110 @@
+Original_Symbol,Symbol_Used,Alias_Used,Ensembl_ID,Present_in_var_X,Present_in_SCT_features,Present_in_raw,Stability_Status,STRING_Cluster_ID,STRING_Cluster_Name,Status
+A2M,A2M,,ENSG00000175899,True,True,True,Dynamic,8,Blood microparticle,Present in X and raw
+ACE,ACE,,ENSG00000159640,False,False,False,Dynamic,8,Blood microparticle,Not detected
+ADCY1,ADCY1,,ENSG00000164742,False,False,False,Dynamic,1,PKA activation in glucagon signalling,Not detected
+ADCY10,ADCY10,,ENSG00000143199,False,False,False,Dynamic,1,PKA activation in glucagon signalling,Not detected
+ADCY2,ADCY2,,ENSG00000078295,True,True,True,Dynamic,1,PKA activation in glucagon signalling,Present in X and raw
+ADCY3,ADCY3,,ENSG00000138031,False,False,False,Stable,1,PKA activation in glucagon signalling,Not detected
+ADCY4,ADCY4,,ENSG00000129467,False,False,False,Dynamic,1,PKA activation in glucagon signalling,Not detected
+ADCY5,ADCY5,,ENSG00000173175,False,False,False,Dynamic,1,PKA activation in glucagon signalling,Not detected
+ADCY6,ADCY6,,ENSG00000174233,False,False,False,Stable,1,PKA activation in glucagon signalling,Not detected
+ADCY7,ADCY7,,ENSG00000121281,True,True,True,Stable,1,PKA activation in glucagon signalling,Present in X and raw
+ADCY8,ADCY8,,ENSG00000155897,False,False,False,Stable,1,PKA activation in glucagon signalling,Not detected
+ADCY9,ADCY9,,ENSG00000162104,True,True,True,Stable,1,PKA activation in glucagon signalling,Present in X and raw
+AHSG,AHSG,,ENSG00000145192,False,False,False,Dynamic,8,Blood microparticle,Not detected
+AKT1,AKT1,,ENSG00000142208,False,False,False,Dynamic,3,＋ RHO GTPases Activate NADPH Oxidases,Not detected
+AKT2,AKT2,,ENSG00000105221,False,False,False,Stable,3,＋ RHO GTPases Activate NADPH Oxidases,Not detected
+AKT3,AKT3,,ENSG00000117020,False,False,False,Dynamic,3,＋ RHO GTPases Activate NADPH Oxidases,Not detected
+ALB,ALB,,ENSG00000163631,False,False,False,Dynamic,8,Blood microparticle,Not detected
+ALK,ALK,,ENSG00000171094,False,False,False,Dynamic,4,＋ Epidermal growth factor receptor signaling pathway,Not detected
+ARHGDIB,ARHGDIB,,ENSG00000111348,False,False,False,Stable,5,＋ Rho protein signal transduction,Not detected
+ASAH1,ASAH1,,ENSG00000104763,True,True,True,Stable,10,Sphingolipid metabolism,Present in X and raw
+ATG13,ATG13,,ENSG00000175224,False,False,False,Stable,2,"Autophagy - other, and Mitochondrion disassembly",Not detected
+ATG14,ATG14,,ENSG00000126775,False,False,False,Stable,2,"Autophagy - other, and Mitochondrion disassembly",Not detected
+B2M,B2M,,ENSG00000166710,False,False,False,Dynamic,8,Blood microparticle,Not detected
+BAG1,BAG1,,ENSG00000107262,False,False,False,Stable,9, Response to unfolded protein,Not detected
+BAG3,BAG3,,ENSG00000151929,True,True,True,Dynamic,9, Response to unfolded protein,Present in X and raw
+BCL2L1,BCL2L1,,ENSG00000171552,True,True,True,Stable,7,Apoptosis,Present in X and raw
+BNIP3,BNIP3,,ENSG00000176171,False,False,False,Stable,7,Apoptosis,Not detected
+BNIP3L,BNIP3L,,ENSG00000104765,True,True,True,Dynamic,7,Apoptosis,Present in X and raw
+CDC42,CDC42,,ENSG00000070831,False,False,False,Dynamic,5,＋ Rho protein signal transduction,Not detected
+CDC42EP1,CDC42EP1,,ENSG00000128283,False,False,False,Dynamic,5,＋ Rho protein signal transduction,Not detected
+CDC42EP4,CDC42EP4,,ENSG00000179604,False,False,False,Dynamic,5,＋ Rho protein signal transduction,Not detected
+CDC42SE2,CDC42SE2,,ENSG00000158985,True,True,True,Stable,5,＋ Rho protein signal transduction,Present in X and raw
+CERK,CERK,,ENSG00000100422,False,False,False,Stable,10,Sphingolipid metabolism,Not detected
+CERS2,CERS2,,ENSG00000143418,False,False,False,Stable,10,Sphingolipid metabolism,Not detected
+CFL1,CFL1,,ENSG00000172757,True,True,True,Dynamic,5,＋ Rho protein signal transduction,Present in X and raw
+CFL2,CFL2,,ENSG00000165410,False,False,False,Dynamic,5,＋ Rho protein signal transduction,Not detected
+CP,CP,,ENSG00000047457,False,False,False,Dynamic,8,Blood microparticle,Not detected
+CTSB,CTSB,,ENSG00000164733,False,False,False,Dynamic,7,Apoptosis,Not detected
+CTSD,CTSD,,ENSG00000117984,False,False,False,Dynamic,7,Apoptosis,Not detected
+CTSF,CTSF,,ENSG00000174080,False,False,False,Dynamic,7,Apoptosis,Not detected
+CTSS,CTSS,,ENSG00000163131,True,True,True,Stable,7,Apoptosis,Present in X and raw
+CTSZ,CTSZ,,ENSG00000101160,False,False,False,Dynamic,7,Apoptosis,Not detected
+DEGS1,DEGS1,,ENSG00000143753,False,False,False,Stable,10,Sphingolipid metabolism,Not detected
+DNAJA1,DNAJA1,,ENSG00000086061,True,True,True,Dynamic,9, Response to unfolded protein,Present in X and raw
+DNAJB1,DNAJB1,,ENSG00000132002,True,True,True,Dynamic,9, Response to unfolded protein,Present in X and raw
+DNM1L,DNM1L,,ENSG00000087470,False,False,False,Stable,7,Apoptosis,Not detected
+EEF1A1,EEF1A1,,ENSG00000156508,True,True,True,Dynamic,6,Eukaryotic Translation Elongation,Present in X and raw
+EEF1A2,EEF1A2,,ENSG00000101210,False,False,False,Dynamic,6,Eukaryotic Translation Elongation,Not detected
+EGFR,EGFR,,ENSG00000146648,False,False,False,Dynamic,4,＋ Epidermal growth factor receptor signaling pathway,Not detected
+EIF2S1,EIF2S1,,ENSG00000134001,False,False,False,Stable,6,Eukaryotic Translation Elongation,Not detected
+FIS1,FIS1,,ENSG00000214253,False,False,False,Dynamic,7,Apoptosis,Not detected
+FXN,FXN,,ENSG00000165060,False,False,False,Stable,8,Blood microparticle,Not detected
+GAB1,GAB1,,ENSG00000109458,True,True,True,Stable,4,＋ Epidermal growth factor receptor signaling pathway,Present in X and raw
+GALC,GALC,,ENSG00000054983,False,False,False,Stable,10,Sphingolipid metabolism,Not detected
+GBA,GBA1,GBA1,ENSG00000177628,False,False,False,Stable,10,Sphingolipid metabolism,Not detected
+GBA2,GBA2,,ENSG00000070610,False,False,False,Stable,10,Sphingolipid metabolism,Not detected
+GC,GC,,ENSG00000145321,False,False,False,Dynamic,8,Blood microparticle,Not detected
+GFAP,GFAP,,ENSG00000131095,True,True,True,Dynamic,6,Eukaryotic Translation Elongation,Present in X and raw
+GRB2,GRB2,,ENSG00000177885,True,True,True,Stable,4,＋ Epidermal growth factor receptor signaling pathway,Present in X and raw
+HP,HP,,ENSG00000257017,False,False,False,Dynamic,8,Blood microparticle,Not detected
+HSP90AA1,HSP90AA1,,ENSG00000080824,True,True,True,Dynamic,9, Response to unfolded protein,Present in X and raw
+HSP90AB1,HSP90AB1,,ENSG00000096384,True,True,True,Dynamic,9, Response to unfolded protein,Present in X and raw
+HSPA2,HSPA2,,ENSG00000126803,False,False,False,Dynamic,9, Response to unfolded protein,Not detected
+HSPA4,HSPA4,,ENSG00000170606,True,True,True,Stable,9, Response to unfolded protein,Present in X and raw
+HSPA8,HSPA8,,ENSG00000109971,True,True,True,Dynamic,9, Response to unfolded protein,Present in X and raw
+HSPA9,HSPA9,,ENSG00000113013,False,False,False,Stable,9, Response to unfolded protein,Not detected
+HSPD1,HSPD1,,ENSG00000144381,True,True,True,Stable,9, Response to unfolded protein,Present in X and raw
+INSR,INSR,,ENSG00000171105,False,False,False,Stable,4,＋ Epidermal growth factor receptor signaling pathway,Not detected
+IRS1,IRS1,,ENSG00000169047,False,False,False,Dynamic,4,＋ Epidermal growth factor receptor signaling pathway,Not detected
+IRS2,IRS2,,ENSG00000185950,True,True,True,Stable,4,＋ Epidermal growth factor receptor signaling pathway,Present in X and raw
+JAK2,JAK2,,ENSG00000096968,True,True,True,Stable,4,＋ Epidermal growth factor receptor signaling pathway,Present in X and raw
+MAP3K4,MAP3K4,,ENSG00000085511,True,True,True,Stable,5,＋ Rho protein signal transduction,Present in X and raw
+MFN2,MFN2,,ENSG00000116688,False,False,False,Stable,7,Apoptosis,Not detected
+NACA,NACA,,ENSG00000196531,True,True,True,Dynamic,6,Eukaryotic Translation Elongation,Present in X and raw
+PAK1,PAK1,,ENSG00000149269,True,True,True,Dynamic,5,＋ Rho protein signal transduction,Present in X and raw
+PCBP1,PCBP1,,ENSG00000169564,True,True,True,Dynamic,6,Eukaryotic Translation Elongation,Present in X and raw
+PIK3CA,PIK3CA,,ENSG00000121879,True,True,True,Stable,4,＋ Epidermal growth factor receptor signaling pathway,Present in X and raw
+PLD2,PLD2,,ENSG00000129219,False,False,False,Stable,5,＋ Rho protein signal transduction,Not detected
+PLG,PLG,,ENSG00000122194,False,False,False,Dynamic,8,Blood microparticle,Not detected
+PSAP,PSAP,,ENSG00000197746,True,True,True,Dynamic,10,Sphingolipid metabolism,Present in X and raw
+PTK2,PTK2,,ENSG00000169398,True,True,True,Stable,4,＋ Epidermal growth factor receptor signaling pathway,Present in X and raw
+PTK2B,PTK2B,,ENSG00000120899,True,True,True,Dynamic,4,＋ Epidermal growth factor receptor signaling pathway,Present in X and raw
+PTPN1,PTPN1,,ENSG00000196396,True,True,True,Stable,4,＋ Epidermal growth factor receptor signaling pathway,Present in X and raw
+RABIF,RABIF,,ENSG00000183155,False,False,False,Stable,5,＋ Rho protein signal transduction,Not detected
+RAC2,RAC2,,ENSG00000128340,False,False,False,Stable,5,＋ Rho protein signal transduction,Not detected
+RAC3,RAC3,,ENSG00000169750,False,False,False,Dynamic,5,＋ Rho protein signal transduction,Not detected
+RALA,RALA,,ENSG00000006451,True,True,True,Stable,5,＋ Rho protein signal transduction,Present in X and raw
+RALBP1,RALBP1,,ENSG00000017797,False,False,False,Stable,5,＋ Rho protein signal transduction,Not detected
+RHOA,RHOA,,ENSG00000067560,False,False,False,Stable,5,＋ Rho protein signal transduction,Not detected
+ROCK2,ROCK2,,ENSG00000134318,True,True,True,Stable,4,＋ Epidermal growth factor receptor signaling pathway,Present in X and raw
+RPL13A,RPL13A,,ENSG00000142541,False,False,False,Dynamic,6,Eukaryotic Translation Elongation,Not detected
+RPL32,RPL32,,ENSG00000144713,False,False,False,Dynamic,6,Eukaryotic Translation Elongation,Not detected
+RPLP0,RPLP0,,ENSG00000089157,False,False,False,Dynamic,6,Eukaryotic Translation Elongation,Not detected
+RPS3,RPS3,,ENSG00000149273,False,False,False,Dynamic,6,Eukaryotic Translation Elongation,Not detected
+RPS6,RPS6,,ENSG00000137154,False,False,False,Dynamic,6,Eukaryotic Translation Elongation,Not detected
+RPSA,RPSA,,ENSG00000168028,False,False,False,Dynamic,6,Eukaryotic Translation Elongation,Not detected
+SERPINF2,SERPINF2,,ENSG00000167711,False,False,False,Dynamic,8,Blood microparticle,Not detected
+SMPD1,SMPD1,,ENSG00000166311,False,False,False,Stable,10,Sphingolipid metabolism,Not detected
+SMPD2,SMPD2,,ENSG00000135587,False,False,False,Stable,10,Sphingolipid metabolism,Not detected
+SRC,SRC,,ENSG00000197122,False,False,False,Dynamic,4,＋ Epidermal growth factor receptor signaling pathway,Not detected
+STAT1,STAT1,,ENSG00000115415,True,True,True,Dynamic,4,＋ Epidermal growth factor receptor signaling pathway,Present in X and raw
+STAT3,STAT3,,ENSG00000168610,True,True,True,Stable,4,＋ Epidermal growth factor receptor signaling pathway,Present in X and raw
+SYK,SYK,,ENSG00000165025,True,True,True,Stable,4,＋ Epidermal growth factor receptor signaling pathway,Present in X and raw
+THRA,THRA,,ENSG00000126351,False,False,False,Stable,4,＋ Epidermal growth factor receptor signaling pathway,Not detected
+TTR,TTR,,ENSG00000118271,False,False,False,Dynamic,8,Blood microparticle,Not detected
+UCHL1,UCHL1,,ENSG00000154277,True,True,True,Dynamic,9, Response to unfolded protein,Present in X and raw
+UGT8,UGT8,,ENSG00000174607,True,True,True,Dynamic,10,Sphingolipid metabolism,Present in X and raw
+VDAC1,VDAC1,,ENSG00000213585,True,True,True,Dynamic,7,Apoptosis,Present in X and raw
+WAS,WAS,,ENSG00000015285,False,False,False,Stable,5,＋ Rho protein signal transduction,Not detected

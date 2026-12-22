@@ -1,0 +1,4 @@
+test,x,y,n,statistic,p_value
+spearman,dynamic_frac,peak_abs_delta,8,0.419,0.3013
+spearman,dynamic_frac,bootstrap_frac_remodel,8,0.084,0.8435
+mannwhitney_u_greater,Dynamic-dominant vs Stable-dominant,peak_abs_delta,4v4,10.0,0.3429

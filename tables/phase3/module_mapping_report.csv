@@ -1,0 +1,17 @@
+string_cluster_id,module_name,axis,n_module_genes,n_detected,detected_frac,flag
+1,PKA activation in glucagon signalling,bulk,3,3,1.0,OK
+4,Epidermal growth factor receptor signaling pathway,bulk,12,12,1.0,OK
+5,Rho protein signal transduction,bulk,5,5,1.0,OK
+6,Eukaryotic Translation Elongation,bulk,4,4,1.0,OK
+7,Apoptosis,bulk,4,4,1.0,OK
+8,Blood microparticle,bulk,1,1,1.0,OK
+9,Response to unfolded protein,bulk,9,9,1.0,OK
+10,Sphingolipid metabolism,bulk,3,3,1.0,OK
+1,PKA activation in glucagon signalling,pseudotime,3,3,1.0,OK
+4,Epidermal growth factor receptor signaling pathway,pseudotime,12,12,1.0,OK
+5,Rho protein signal transduction,pseudotime,5,5,1.0,OK
+6,Eukaryotic Translation Elongation,pseudotime,4,4,1.0,OK
+7,Apoptosis,pseudotime,4,4,1.0,OK
+8,Blood microparticle,pseudotime,1,1,1.0,OK
+9,Response to unfolded protein,pseudotime,9,9,1.0,OK
+10,Sphingolipid metabolism,pseudotime,3,3,1.0,OK

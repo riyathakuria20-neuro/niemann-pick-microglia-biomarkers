@@ -1,0 +1,9 @@
+module_id,module_size,genes_in_sig,sig_size,odds_ratio,p_raw,hit_genes,p_fdr,neg_log10_p_fdr,source
+1,3,0,491,0.0,1.0,,1.0,-0.0,"LINCS_L1000_CRISPR_KO_Consensus_Sigs (SMPD1 Up+Down, 491 genes)"
+4,12,0,491,0.0,1.0,,1.0,-0.0,"LINCS_L1000_CRISPR_KO_Consensus_Sigs (SMPD1 Up+Down, 491 genes)"
+5,5,0,491,0.0,1.0,,1.0,-0.0,"LINCS_L1000_CRISPR_KO_Consensus_Sigs (SMPD1 Up+Down, 491 genes)"
+6,4,0,491,0.0,1.0,,1.0,-0.0,"LINCS_L1000_CRISPR_KO_Consensus_Sigs (SMPD1 Up+Down, 491 genes)"
+7,4,0,491,0.0,1.0,,1.0,-0.0,"LINCS_L1000_CRISPR_KO_Consensus_Sigs (SMPD1 Up+Down, 491 genes)"
+8,1,0,491,0.0,1.0,,1.0,-0.0,"LINCS_L1000_CRISPR_KO_Consensus_Sigs (SMPD1 Up+Down, 491 genes)"
+9,9,0,491,0.0,1.0,,1.0,-0.0,"LINCS_L1000_CRISPR_KO_Consensus_Sigs (SMPD1 Up+Down, 491 genes)"
+10,3,0,491,0.0,1.0,,1.0,-0.0,"LINCS_L1000_CRISPR_KO_Consensus_Sigs (SMPD1 Up+Down, 491 genes)"

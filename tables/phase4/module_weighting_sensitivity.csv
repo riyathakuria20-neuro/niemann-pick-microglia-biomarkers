@@ -1,0 +1,9 @@
+module_id,module_name,score_50/50,rank_50/50,score_60/40,rank_60/40,score_70/30,rank_70/30,tier_50/50,tier_60/40,tier_70/30,tier_changes
+1,PKA activation in glucagon signalling,0.1967,8,0.2202,7,0.2438,6,Low,Low,Low,False
+4,Epidermal growth factor receptor signaling pathway,0.2935,6,0.2535,6,0.2135,7,Low,Low,Low,False
+5,Rho protein signal transduction,0.2002,7,0.1864,8,0.1726,8,Low,Low,Low,False
+6,Eukaryotic Translation Elongation,0.4698,4,0.5195,3,0.5693,2,Mid,High,High,True
+7,Apoptosis,0.3616,5,0.3424,5,0.3233,5,Mid,Mid,Mid,False
+8,Blood microparticle,0.5346,2,0.6277,1,0.7207,1,High,High,High,False
+9,Response to unfolded protein,0.5359,1,0.5479,2,0.5599,3,High,High,High,False
+10,Sphingolipid metabolism,0.5247,3,0.4667,4,0.4086,4,High,Mid,Mid,True
